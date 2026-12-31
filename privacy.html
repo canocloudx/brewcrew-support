@@ -15,7 +15,7 @@
 </head>
 <body>
 <h1>Brew Crew Privacy Policy</h1>
-<p>Updated November 29, 2026</p>
+<p>Updated December 26, 2026</p>
 <p><a href="https://brewcrew.creamcoff.com/bg/privacy/tr" lang="tr" hreflang="tr">Türkçe</a></p>
 <p>This policy describes Brew Crew's game, optional gameplay statistics, diagnostic information, optional sponsor-break ads and connected features. For privacy questions or requests, contact <a href="mailto:can@analoggg.com">can@analoggg.com</a>.</p>
 
@@ -26,6 +26,8 @@
 <ul>
   <li>An app-generated random installation identifier, event and session identifiers, event times, platform, app version and build.</li>
   <li>Game interactions such as sessions, tutorial progress, shifts, levels, virtual currency activity and furniture viewing, purchases and placement. Some new events are available only in newer builds.</li>
+  <li>In versions after 2.4.0: that the Jade Vault was opened and from where, which pack you tapped, and whether the purchase went through, was cancelled, is waiting or failed. These events carry no price, receipt or payment details.</li>
+  <li>In versions after 2.4.0: how far a level had got when you left it (moves made, moves refused, guests served and seconds since your last move). On Android 11 and later, also one word from the system for why a game that ended without a goodbye was closed, such as a crash, a freeze or a lack of memory.</li>
   <li>Diagnostic counts and performance summaries. iOS can report crash/hang counts and launch, responsiveness and memory summaries; Android reports crash counts and rendering-stall summaries, including delay duration and how often visual effects are reduced after a stall.</li>
 </ul>
 <p>The random identifier lets us connect events from the same app installation. It is pseudonymous, not an advertising identifier or a claim that the data is anonymous. It may persist through a device backup or restore. Analytics events do not include your name, email, payment-card details, raw purchase tokens or raw crash stacks. We do not use these events for advertising across other companies' apps or sell them to data brokers.</p>
@@ -36,7 +38,7 @@
 <p>Your game progress, café arrangement, settings and saved playlist links are stored on your device. On iOS, supported saves that are not connected to a purchase account can synchronize through Apple's iCloud key-value service when your Apple account is available. A café connected to a purchase account uses a wallet and save bound to that device; it does not use this iCloud save service. Signing in does not provide cross-device restoration of that café or its remaining currency. The account wallet is excluded from device backups. Other app data may be retained or restored by operating-system backups where enabled.</p>
 <p>The iOS game can submit scores through Game Center when that feature is available and authenticated. Apple's account and service settings govern these features. Android currently has a local game save; there is no Brew Crew iCloud or cross-device account-save service on Android.</p>
 <p>The game fetches remote game configuration from our service even when Gameplay stats is off. These configuration requests do not include the analytics installation identifier in their request body or URL. Our service uses Hetzner hosting and Cloudflare network protection. These providers receive connection information, including IP addresses, to deliver and protect requests. Our server access logs record IP addresses, request times, requested paths, response status and size, and user-agent and referrer information when supplied. These logs are configured to rotate daily and retain 14 archived files; periodic cleanup can take additional time. This connection processing continues when Gameplay stats is off. We do not use this information to infer your location for gameplay analytics.</p>
-<p>Music links open Spotify only when you choose them. Spotify handles that activity under its own policies. Reminders use the device's notification system and its permission settings.</p>
+<p>Music links open Spotify only when you choose them. Spotify handles that activity under its own policies. Reminders use the device's notification system and its permission settings. After a level you win, the game may ask the store to show its own rating sheet: Apple's on iOS and, in Android versions after 2.4.0, Google Play's. What you enter there goes to the store and can be shown publicly; the game does not learn whether you rated it.</p>
 
 <h2>Purchases</h2>
 <p>Where purchases are offered in a released build, Apple or Google processes payment through its store. The game receives product and transaction information to deliver virtual items and recover unfinished transactions. Payment-card details are handled by the store, not Brew Crew. Virtual currency and item activity can appear in gameplay statistics when enabled.</p>
